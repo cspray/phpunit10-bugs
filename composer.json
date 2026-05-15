@@ -2,7 +2,7 @@
   "name": "cspray/phpunit10-bugs",
   "description": "A repo meant to isolate problems with PHPUnit 10 events in isolation",
   "require": {
-    "phpunit/phpunit": "^10.0"
+    "phpunit/phpunit": "^12.5"
   }
   ,
   "require-dev": {
